@@ -135,6 +135,7 @@ body.premiere-body:not(.journey-open)>.topbar{display:none}
 .premiere-button b{font-size:18px;font-weight:400}
 .go-prank{position:fixed;z-index:60;left:50%;bottom:clamp(28px,8vh,76px);transform:translate(-50%,14px) scale(.96);padding:14px 24px;border:1px solid #efc27f88;border-radius:999px;background:linear-gradient(135deg,#351936f2,#17131df5);box-shadow:0 12px 38px #0006,0 0 25px #e7c3b52a;color:var(--cream);font:700 clamp(16px,3.5vw,22px) var(--sans);white-space:nowrap;opacity:0;visibility:hidden;transition:opacity .28s ease,transform .28s ease,visibility .28s}
 .go-prank.is-visible{opacity:1;visibility:visible;transform:translate(-50%,0) scale(1)}
+#goPrank[hidden]{display:none!important}
 .premiere-footnote{min-height:15px;margin:13px 0 0;color:#8A8170;font:10px var(--sans)}
 .premiere-footer{grid-area:footer;align-self:end;display:flex;justify-content:space-between;align-items:center;padding:0 23px;border-top:1px solid #17344A35;color:#687877;font:8px 'DM Sans',sans-serif;letter-spacing:.14em}
 .premiere-room.premiere-live{background:#D94F36;color:#F7EBD3;transition:background .9s}

@@ -235,9 +235,10 @@ $('#startBtn')?.addEventListener('click', (event) => {
   window.dispatchEvent(new CustomEvent('neda:show-birthday', { detail: { x: event.clientX, y: event.clientY } }));
   const prank = $('#goPrank');
   if (!prank) return;
+  prank.hidden = false;
   prank.classList.add('is-visible');
   clearTimeout(window.nedaPrankTimeout);
-  window.nedaPrankTimeout = setTimeout(() => prank.classList.remove('is-visible'), 3500);
+  window.nedaPrankTimeout = setTimeout(() => { prank.classList.remove('is-visible'); prank.hidden = true; }, 3500);
 });
 
 
